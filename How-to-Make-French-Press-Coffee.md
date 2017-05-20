@@ -1,0 +1,5 @@
+French press is not a new name in the world of coffee. Its presence has long been one of the manual methods of brew in brewing coffee. Unlike other brew manuals that use paper filters or able kone, the french press is different from the simplicity that makes it alluring and timeless.
+
+Then how is the coffee produced? If you know how to use it, brewed coffee using a french press will give you a ‘feature’ that is no less delicious than other methods. Unfiltered paper causes the french press to produce a flavor with richer, smoother and slightly oily. Even so the french press allows your coffee smell stronger and certainly fun.
+
+Then <a href="http://howtomakefrenchpresscoffee.com/">How to Make French Press Coffee</a> in a way that is good and correct for the coffee produced in accordance with expectations? Here we describe the steps for your french press to produce the right coffee.
